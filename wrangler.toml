@@ -1,0 +1,8 @@
+name = "portofolio-web"
+compatibility_date = "2025-05-01"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "portofolio-db"
+database_id = "4491ed48-fcb6-4b67-a9e0-59e7a7d579c6"
